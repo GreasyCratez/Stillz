@@ -1,0 +1,29 @@
+{
+  "name": "Stillz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Stil",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "STILLZ",
+  "knobs": [
+    { "parameter": 4, "label": "Decay" },
+    { "parameter": 7, "label": "Gliss" },
+    { "parameter": 2, "label": "Effect" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 3, "label": "Attack" },
+    { "parameter": 10, "label": "Type" },
+    { "parameter": 1, "label": "Dry" }
+  ],
+  "file32": "VST/stillz-arm32.so",
+  "file64": "VST/stillz-arm64.so",
+  "description": "Freeze and synth pedal with eleven effects",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf",
+  "license": "MIT"
+}
